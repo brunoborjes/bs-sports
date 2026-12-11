@@ -106,7 +106,7 @@ O projeto está hospedado na **Vercel**, permitindo publicação e atualização
 
 🔗 **Projeto online:**
 
-https://bs-sports.vercel.app/
+https://www.bsorganizacoesesportivas.com.br
 
 ---
 
